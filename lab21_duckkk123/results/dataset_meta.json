@@ -1,0 +1,17 @@
+{
+  "dataset_name": "5CD-AI/Vietnamese-alpaca-gpt4-gg-translated",
+  "n_samples": 300,
+  "train_samples": 270,
+  "eval_samples": 30,
+  "instruction_col": "instruction_vi",
+  "input_col": "input_vi",
+  "output_col": "output_vi",
+  "token_min": 31,
+  "token_max": 713,
+  "token_p50": 206,
+  "token_p95": 537,
+  "token_p99": 680,
+  "max_seq_length": 1024,
+  "rounded_p95": 1024,
+  "seed": 42
+}

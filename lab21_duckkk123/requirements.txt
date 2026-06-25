@@ -1,0 +1,13 @@
+# Reproduce in Google Colab GPU / CUDA runtime
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+transformers>=4.46
+trl>=0.12,<0.16
+peft
+accelerate
+bitsandbytes
+datasets
+matplotlib
+seaborn
+pandas
+safetensors
+huggingface_hub

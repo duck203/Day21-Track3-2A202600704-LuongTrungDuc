@@ -1,0 +1,5 @@
+rank,alpha,trainable_params,total_params,train_time_sec,train_time_min,peak_vram_gb,eval_loss,eval_perplexity,adapter_path
+8,16,2293760,1805757440,331.776436,5.529607,6.023626,1.649390,5.203803,/content/lab21_SUBMISSION/adapters/r8
+16,32,4587520,1808051200,329.866735,5.497779,6.845876,1.638631,5.148117,/content/lab21_SUBMISSION/adapters/r16
+64,128,18350080,1821813760,332.558640,5.542644,7.796164,1.638415,5.147004,/content/lab21_SUBMISSION/adapters/r64
+Base,-,-,-,-,-,-,2.137598,8.479047,-
